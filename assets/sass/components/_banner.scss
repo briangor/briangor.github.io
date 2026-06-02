@@ -1,0 +1,48 @@
+#archive-banner {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  text-align: center;
+  padding: 10px 40px;
+  font-size: 0.875rem;
+  border-bottom: 2px solid #f0a500;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+#archive-banner p {
+  margin: 0;
+}
+
+#archive-banner a {
+  color: #f0a500;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#archive-banner a:hover {
+  text-decoration: underline;
+}
+
+#archive-banner-close {
+  background: none;
+  border: 1px solid #e0e0e0;
+  color: #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 2px 7px;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+#archive-banner-close:hover {
+  background-color: #f0a500;
+  border-color: #f0a500;
+  color: #1a1a2e;
+}

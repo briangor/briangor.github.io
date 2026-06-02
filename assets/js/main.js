@@ -1,3 +1,16 @@
+// Archive banner — uses sessionStorage so it reappears on every refresh
+const banner = document.getElementById('archive-banner');
+const closeBtn = document.getElementById('archive-banner-close');
+
+if (sessionStorage.getItem('bannerClosed')) {
+  banner.style.display = 'none';
+}
+
+closeBtn.addEventListener('click', () => {
+  banner.style.display = 'none';
+  sessionStorage.setItem('bannerClosed', 'true');
+});
+
 (function($) {
 
 	var	$window = $(window),
