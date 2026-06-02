@@ -247,8 +247,13 @@ Class HelloWorld {
                 <li><a href="https://x.com/0xb13_/" target="_blank" class="icon brands fa-twitter"><span
                             class="label">X</span></a></li>
             </ul>
-            <p class="copyright">&copy; Brian Gor 2025</p>
-
+            <p class="copyright">&copy; Brian Gor <span id="current-year"></span></p>
+            <script>
+                // get the current year 
+                const currentYear = new Date().getFullYear();
+                // set the current year in the footer
+                document.getElementById('current-year').textContent = currentYear;
+            </script>
         </footer>
 
     </div>
